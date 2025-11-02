@@ -1,0 +1,135 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(5, 3, 3);
+    color: white;
+    line-height: 1.2;
+}
+.maintitle{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    text-align: center;
+    background: #1ca9e6;
+background: linear-gradient(
+    90deg,
+     rgba(28, 169, 230, 1) 100%,
+     rgba(78, 153, 99, 1) 56%, 
+     rgba(135, 135, 135, 1) 92%);
+background-clip: text;
+color: transparent;
+letter-spacing: 5px;
+   
+}
+.navlist{
+    list-style: none;
+}
+.navunlist{
+    padding: 10px;
+}
+
+.navtext{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-family: monospace;
+    padding: 15px 10px;
+}
+nav{
+    border: 3px solid aqua;
+    width: 800px;
+    border-radius: 50px;
+    background-color: aqua;
+    color: black;
+    margin: 10px auto;
+}
+.navlist{
+    display: inline;
+    margin-right: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+.logo{
+    border-radius: 50px;
+}
+.videosec{
+    width: 100%;
+}
+.info{
+    text-align: center;
+    font-size: 20px;
+    color: aliceblue;
+}
+section,footer{
+    width: 80%;
+    border: 3px solid rgb(221, 221, 221);
+    margin: 5px auto;
+    padding: 30px;
+    border-radius: 30px;
+     background: #878787;
+background: linear-gradient(90deg, rgba(135, 135, 135, 1) 0%, rgba(46, 93, 179, 1) 0%, rgba(32, 123, 168, 1) 64%, rgba(28, 169, 230, 1) 92%);;
+transition:  box-shadow 5s;
+}
+
+section:hover,
+footer:hover{
+    box-shadow: 5px 10px 30px rgb(118, 179, 232);
+    cursor: pointer;
+    transition:  box-shadow 5s;
+
+}
+.sectiontitle{
+    color: yellow;
+    font-weight: 800;
+
+}
+.pro{
+    list-style-type:none;
+    border: 3px solid black;
+    border-radius: 5px;
+    background-color: wheat;
+    padding: 5px;
+
+}
+.ject{
+    list-style-type: none;  
+    border: 3px solid black;
+    border-radius: 5px;
+    background-color: wheat;
+    padding: 5px;
+}
+.Email{
+    list-style-type: none;
+    
+}
+#para{
+    padding-bottom:10px ;
+    color: antiquewhite;
+}
+
+#github{
+
+    text-decoration: none;
+    color: rgb(99, 0, 0);
+    border: 2px solid black;
+    border-radius:5px;
+    background-color: wheat;
+    padding: 5px;
+    
+}
+li{
+    color:antiquewhite;
+   
+}
+h2{
+    color: rgb(220, 196, 37);
+}
+dt{
+    color: antiquewhite;
+}
+dd{
+    color: antiquewhite;
+}
